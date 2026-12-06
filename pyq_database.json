@@ -209,7 +209,25 @@
       "type": "folder",
       "title": "CGSSB / CGVYAPAM",
       "image": "https://drive.google.com/file/d/1IEqnj0iTGALUEK5NgHnDQyc8EAueaYN_/view?usp=drivesdk",
-      "children": []
+      "children": [
+        {
+          "id": "id_1796554404575_3jdx",
+          "type": "folder",
+          "title": "Assistant Teacher (सहायक शिक्षक)",
+          "image": "",
+          "children": [
+            {
+              "id": "id_1796554464606_lpyv",
+              "type": "pdf",
+              "title": "Assistant Teacher 2026",
+              "heldOn": "06/12/2026",
+              "link": "https://drive.google.com/file/d/1402hA2al1h5tx9m72vl2Tg81Ts_pt41M/view?usp=drivesdk",
+              "answerKeyLink": "",
+              "syllabusLink": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "id_1795352234753_sck1",
