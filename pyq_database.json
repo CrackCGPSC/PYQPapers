@@ -233,6 +233,13 @@
           "title": "Teacher (शिक्षक)",
           "image": "",
           "children": []
+        },
+        {
+          "id": "id_1796714546253_u6fn",
+          "type": "folder",
+          "title": "Lecturer (व्याख्याता)",
+          "image": "",
+          "children": []
         }
       ]
     },
