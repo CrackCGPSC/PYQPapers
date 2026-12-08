@@ -239,7 +239,25 @@
           "type": "folder",
           "title": "Lecturer (व्याख्याता)",
           "image": "",
-          "children": []
+          "children": [
+            {
+              "id": "id_1796716531177_8nwv",
+              "type": "folder",
+              "title": "History Lecturer",
+              "image": "",
+              "children": [
+                {
+                  "id": "id_1796716632312_qcjo",
+                  "type": "pdf",
+                  "title": "CG Lecturer (History) 2026",
+                  "heldOn": "29/11/2026",
+                  "link": "https://drive.google.com/file/d/1VucuFKYKecXWGwuEVTZbnGjKbNxftfRh/view?usp=drivesdk",
+                  "answerKeyLink": "",
+                  "syllabusLink": "https://drive.google.com/file/d/16pClZoENwxLxKjkBkG2UY5y6QsHXI5KF/view?usp=drivesdk"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
