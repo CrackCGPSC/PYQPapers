@@ -167,7 +167,17 @@
               "type": "folder",
               "title": "Paper 1 (General Studies)",
               "image": "",
-              "children": []
+              "children": [
+                {
+                  "id": "id_1797782220930_pifl",
+                  "type": "pdf",
+                  "title": "CGPSC Pre 2020 Paper 1",
+                  "heldOn": "14/02/2020",
+                  "link": "https://psc.cg.gov.in/PDFs/QPs/SSE/PRE/PAPER1/PAPER1_2020.PDF",
+                  "answerKeyLink": "",
+                  "syllabusLink": ""
+                }
+              ]
             },
             {
               "id": "id_1795397675134_12z2",
