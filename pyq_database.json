@@ -172,8 +172,17 @@
                   "id": "id_1797782220930_pifl",
                   "type": "pdf",
                   "title": "CGPSC Pre 2020 Paper 1",
-                  "heldOn": "14/02/2020",
+                  "heldOn": "14/02/2021",
                   "link": "https://psc.cg.gov.in/PDFs/QPs/SSE/PRE/PAPER1/PAPER1_2020.PDF",
+                  "answerKeyLink": "",
+                  "syllabusLink": ""
+                },
+                {
+                  "id": "id_1797782365000_kla9",
+                  "type": "pdf",
+                  "title": "CGPSC Pre 2021 Paper 1",
+                  "heldOn": "13/02/2022",
+                  "link": "https://psc.cg.gov.in/PDFs/QPs/SSE/PRE/PAPER1/PAPER1_2021.PDF",
                   "answerKeyLink": "",
                   "syllabusLink": ""
                 }
