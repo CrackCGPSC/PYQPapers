@@ -232,7 +232,17 @@
           "type": "folder",
           "title": "Teacher (शिक्षक)",
           "image": "",
-          "children": []
+          "children": [
+            {
+              "id": "id_1797781605620_o2zm",
+              "type": "pdf",
+              "title": "CG Teacher SST 2026",
+              "heldOn": "20/12/2026",
+              "link": "https://drive.google.com/file/d/1hgzmWfFScb68xNG-Sh8FSuoqsRrLlLRy/view?usp=drivesdk",
+              "answerKeyLink": "",
+              "syllabusLink": "https://drive.google.com/file/d/1X_0KYmI6WQZbvarp3_U-9UfvX2ZFsiO3/view?usp=drivesdk"
+            }
+          ]
         },
         {
           "id": "id_1796714546253_u6fn",
